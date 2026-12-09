@@ -1,3 +1,33 @@
-h1 {
-    color: crimson;
+*,
+*::after,
+*::before {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 15% 1fr;
+    grid-template-rows: 20% 1fr;
+    grid-template-areas:
+        "sidebar header"
+        "sidebar main";
+}
+
+.header {
+    background-color: lightcoral;
+    grid-area: header;
+}
+
+.sidebar {
+    background-color: lightseagreen;
+    grid-area: sidebar;
+}
+
+main {
+    background-color: lightsalmon;
+    grid-area: main;
 }
